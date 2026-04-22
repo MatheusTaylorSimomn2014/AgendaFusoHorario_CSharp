@@ -6,7 +6,7 @@ Uma aplicação de console em C# para gerenciar compromissos com suporte a múlt
 
 ## Nomes e RM
 
-- Matheus Taylor, RM556211 (3ESPF)
+- Matheus Taylor, RM556211 
 - Henrique maldonado, RM557270
 
 ---
