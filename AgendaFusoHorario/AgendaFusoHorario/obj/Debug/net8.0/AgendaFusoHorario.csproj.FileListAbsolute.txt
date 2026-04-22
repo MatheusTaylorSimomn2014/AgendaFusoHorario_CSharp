@@ -1,0 +1,14 @@
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\bin\Debug\net8.0\AgendaFusoHorario.exe
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\bin\Debug\net8.0\AgendaFusoHorario.deps.json
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\bin\Debug\net8.0\AgendaFusoHorario.runtimeconfig.json
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\bin\Debug\net8.0\AgendaFusoHorario.dll
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\bin\Debug\net8.0\AgendaFusoHorario.pdb
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.AssemblyInfoInputs.cache
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.AssemblyInfo.cs
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.csproj.CoreCompileInputs.cache
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.dll
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\refint\AgendaFusoHorario.dll
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.pdb
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\AgendaFusoHorario.genruntimeconfig.cache
+C:\Users\labsfiap\Downloads\AgendaFusoHorario\AgendaFusoHorario\AgendaFusoHorario\obj\Debug\net8.0\ref\AgendaFusoHorario.dll
